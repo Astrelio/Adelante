@@ -1,0 +1,23 @@
+# Credenciales de Firebase (NUNCA subir a Git)
+Firebase/*-service-account.json
+Firebase/adelante-service-account.json
+
+# Configuración de producción
+appsettings.Production.json
+
+# Binarios de compilación
+bin/
+obj/
+*.dll
+*.exe
+
+# IDE
+.idea/
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+npm-debug.log*
+Firebase/*-service-account.json

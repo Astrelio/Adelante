@@ -1,0 +1,51 @@
+# Autodetectar saltos de línea (LF en Linux/Mac, CRLF en Windows)
+* text=auto
+
+# Forzar LF en archivos de código fuente
+*.cs text eol=lf
+*.cshtml text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.xml text eol=lf
+*.md text eol=lf
+*.csproj text eol=lf
+*.sln text eol=lf
+*.slnx text eol=lf
+
+# Archivos de configuración
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.editorconfig text eol=lf
+
+# Scripts de PowerShell
+*.ps1 text eol=crlf
+
+# Imágenes (binario)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+
+# Documentos (binario)
+*.pdf binary
+*.doc binary
+*.docx binary
+
+# Archivos de Firebase
+*.rules text eol=lf
+firebase.json text eol=lf
+firestore.indexes.json text eol=lf
+
+# Credenciales (NUNCA hacer commit, pero por seguridad)
+*-service-account.json text eol=lf -diff -merge
+appsettings.Production.json text eol=lf -diff -merge
+
+# Binarios y outputs (NUNCA hacer commit)
+bin/ -diff -merge
+obj/ -diff -merge
+*.dll binary -diff -merge
+*.exe binary -diff -merge
+*.pdb binary -diff -merge

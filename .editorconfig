@@ -1,0 +1,81 @@
+# https://editorconfig.org
+
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.cs]
+# Organizar using statements
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
+
+# Estilo de código C#
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+dotnet_style_qualification_for_method = false:suggestion
+dotnet_style_qualification_for_event = false:suggestion
+
+# Preferir lenguaje sobre tipos
+dotnet_style_predefined_type_for_locals_parameters_members = true:suggestion
+dotnet_style_predefined_type_for_member_access = true:suggestion
+
+# Preferir var
+dotnet_style_prefer_inferred_variable_names = true:suggestion
+dotnet_style_prefer_inferred_anonymous_type_member_names = true:suggestion
+dotnet_style_prefer_explicitly_constructed_anonymous_types = false:suggestion
+
+# Preferir collection initializer
+dotnet_style_collection_initializer = true:suggestion
+
+# Preferir object initializer
+dotnet_style_object_initializer = true:suggestion
+
+# Preferir explicit cast
+csharp_style_prefer_explicit_cast = true:suggestion
+
+# Preferir pattern matching
+csharp_style_pattern_matching_over_is_with_cast_check = true:suggestion
+csharp_style_pattern_matching_over_as_with_null_check = true:suggestion
+
+# Preferir local function
+csharp_style_prefer_local_function_over_anonymous_function = true:suggestion
+
+# Preferir null propagation
+csharp_style_prefer_null_propagation = true:suggestion
+
+# Preferir coalesce expression
+csharp_style_prefer_coalesce_expression = true:suggestion
+
+# Spacing
+csharp_space_after_cast = false
+csharp_space_after_keywords_in_control_flow_statements = true
+csharp_space_between_method_declaration_name_and_open_parenthesis = false
+csharp_space_between_method_declaration_empty_parameter_list_parentheses = false
+csharp_space_between_method_call_name_and_opening_parenthesis = false
+csharp_space_between_parentheses = false
+
+# Wrapping
+csharp_preserve_single_line_statements = false
+csharp_preserve_single_line_blocks = false
+
+[*.cshtml]
+indent_size = 4
+indent_style = space
+
+[*.json]
+indent_size = 2
+
+[*.xml]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false
+
+[*.{cs,cshtml,json,xml,md,js,css}]
+indent_size = 4
